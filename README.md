@@ -1,7 +1,7 @@
 # MyOS
 
-MyOS is a desktop operating system for 64-bit PCs, written from scratch: its own kernel, drivers and desktop. It runs its own programs and,
-with the help of Wine, many unmodified Windows programs.
+MyOS is a modern desktop operating system for 64-bit PCs and virtual machines. It combines a fast kernel of its own and a clear user interface
+with the ability to run Windows programs. Updates, encryption, user accounts and a firewall are built in.
 
 This is the place for finished files. The source code of MyOS is not published here.
 
@@ -16,8 +16,12 @@ You do not have to download anything by hand: MyOS looks for new versions by its
 
 GitHub adds archives called "Source code" to every release automatically. They only contain a short text.
 
-## Parts of other projects
+## Copyright
+
+Copyright (c) 2026-2027 by Christian Kassler, CAD-KAS Kassler Computersoftware GbR, https://www.cadkas.com
 
 MyOS contains parts of other projects, among them Wine (LGPL 2.1 or later), Mesa 3D (MIT), FreeType, BearSSL, zlib, libpng and libjpeg.
 **Settings > About > Licences** in MyOS shows all of them with their licences. The source code of the Wine parts, including the changes made for
 MyOS, is available on request: please open an issue here.
+
+Windows is a trademark of Microsoft Corporation. MyOS is not affiliated with Microsoft.
