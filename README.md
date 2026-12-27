@@ -1,17 +1,23 @@
-# MyOS – Updates
+# MyOS
 
-Hier liegen die fertigen Update-Pakete für MyOS. Von Hand muss nichts heruntergeladen werden: MyOS sucht beim Start selbst danach und
-bietet sie unter **Einstellungen > Update** an.
+MyOS is a desktop operating system for 64-bit PCs, written from scratch: its own kernel, drivers and desktop. It runs its own programs and,
+with the help of Wine, many unmodified Windows programs.
 
-- `latest.txt` beschreibt die neueste Version. Diese Datei und alle Pakete sind unterschrieben; MyOS prüft das vor der Installation.
-- Die Pakete (`.myu`) liegen unter [Releases](../../releases). Für einen Computer ohne Internet: das Paket auf einen Stick kopieren und
-  in MyOS **Einstellungen > Update > Aus einer Datei installieren ...** wählen.
-- Jedes Update lässt sich dort auch wieder rückgängig machen.
+This is the place for finished files. The source code of MyOS is not published here.
 
-MyOS enthält Teile anderer Projekte, unter anderem Wine (LGPL 2.1 oder neuer), Mesa 3D (MIT), FreeType, BearSSL, zlib, libpng und
-libjpeg. Den Quelltext der Wine-Teile mit den Änderungen für MyOS gibt es auf Anfrage: bitte hier ein Issue anlegen.
+## Updates
 
----
+You do not have to download anything by hand: MyOS looks for new versions by itself and offers them in **Settings > Update**.
 
-*Ready-made update packages for MyOS. MyOS finds and installs them itself (Settings > Update); every package is signed. The source of the
-Wine parts (LGPL) including the changes made for MyOS is available on request: please open an issue.*
+- [`latest.txt`](latest.txt) describes the newest version. This file and all packages are signed; MyOS checks the signature before it installs anything.
+- The packages (`.myu`) are under [Releases](../../releases). For a computer without Internet, copy the package that starts from your version
+  (`...-from-VERSION.myu`) to a stick and choose **Settings > Update > Install from a file ...** in MyOS.
+- Every update can be undone on the same page.
+
+GitHub adds archives called "Source code" to every release automatically. They only contain a short text.
+
+## Parts of other projects
+
+MyOS contains parts of other projects, among them Wine (LGPL 2.1 or later), Mesa 3D (MIT), FreeType, BearSSL, zlib, libpng and libjpeg.
+**Settings > About > Licences** in MyOS shows all of them with their licences. The source code of the Wine parts, including the changes made for
+MyOS, is available on request: please open an issue here.
