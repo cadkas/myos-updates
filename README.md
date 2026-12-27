@@ -21,7 +21,8 @@ GitHub adds archives called "Source code" to every release automatically. They o
 Copyright (c) 2026-2027 by Christian Kassler, CAD-KAS Kassler Computersoftware GbR, https://www.cadkas.com
 
 MyOS contains parts of other projects, among them Wine (LGPL 2.1 or later), Mesa 3D (MIT), FreeType, BearSSL, zlib, libpng and libjpeg.
-**Settings > About > Licences** in MyOS shows all of them with their licences. The source code of the Wine parts, including the changes made for
-MyOS, is available on request: please open an issue here.
+**Settings > About > Licences** in MyOS shows all of them with their licences.
+
+The source code of the Wine parts, with all changes made for MyOS, is public: **[cadkas/myos-wine](https://github.com/cadkas/myos-wine)**.
 
 Windows is a trademark of Microsoft Corporation. MyOS is not affiliated with Microsoft.
